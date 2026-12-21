@@ -116,7 +116,7 @@ MAX_RESULTS = 200
 ---
 
 <div align="center">
-**Developed by Muhammad Haroon**
+Developed by Muhammad Haroon
 
 Computer Science Student | AI & Machine Learning
 
